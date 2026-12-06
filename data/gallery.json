@@ -1,0 +1,27 @@
+[
+  {
+    "src": "assets/img/about/bbva-race.webp",
+    "alt": "Three runners wearing medals in front of a BBVA sign.",
+    "caption": "BBVA race"
+  },
+  {
+    "src": "assets/img/about/graduation.webp",
+    "alt": "A graduate holding a UNITEC diploma beside two guests.",
+    "caption": "Graduation at UNITEC"
+  },
+  {
+    "src": "assets/img/about/bmw.webp",
+    "alt": "A group standing in front of a large BMW sign.",
+    "caption": "With the team at BMW"
+  },
+  {
+    "src": "assets/img/about/able-challenge.webp",
+    "alt": "A team presenting on stage at BBVA AbleChallenge.",
+    "caption": "Presenting at BBVA AbleChallenge"
+  },
+  {
+    "src": "assets/img/about/lincemun.webp",
+    "alt": "LINCEMUN participants posing on steps with country flags.",
+    "caption": "LINCEMUN"
+  }
+]
