@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://v1ctorvega.github.io/msc-portfolio/sitemap.xml
